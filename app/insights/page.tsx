@@ -74,6 +74,13 @@ const insightsBlogSchema = {
       blogPost: [
         {
           '@type': 'BlogPosting',
+          headline: 'AI Agent Memory: How It Works and Why Your Agents Need to Dream',
+          url: 'https://invisigent.ai/insights/ai-agent-memory',
+          datePublished: '2026-12-06',
+          image: 'https://invisigent.ai/blog-ai-agent-memory.svg',
+        },
+        {
+          '@type': 'BlogPosting',
           headline: 'LLM Inference, Explained: Why Your Model Is Slow and How to Fix It',
           url: 'https://invisigent.ai/insights/llm-inference-optimization',
           datePublished: '2026-11-09',
@@ -265,6 +272,16 @@ export default function InsightsPage() {
             gap: 'clamp(1.25rem, 3vw, 2rem)',
           }}
         >
+          <BlogCard
+            imageSrc="/blog-ai-agent-memory.svg"
+            imageAlt="AI agent memory diagram: transcripts, notes, wiki pages and a small always-loaded memory file, with an offline dreaming loop that verifies, consolidates, promotes and prunes memory between sessions"
+            category="AI Engineering"
+            readTime="13 min read"
+            heading="AI Agent Memory: How It Works and Why Your Agents Need to Dream"
+            excerpt="Most agents forget everything overnight, and the ones that take notes end up trusting stale ones. How AI agent memory works, the four types of memory an agent needs, what is worth saving, and the overnight dreaming job that keeps it accurate."
+            author="Invisigent Research"
+            href="/insights/ai-agent-memory"
+          />
           <BlogCard
             imageSrc="/blog-llm-inference-optimization.svg"
             imageAlt="LLM inference pipeline: a compute-bound prefill pass fills a paged KV cache, then memory-bound decode steps generate tokens, sped up by continuous batching and speculative decoding"

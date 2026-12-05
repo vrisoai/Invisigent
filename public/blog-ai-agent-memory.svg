@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="AI agent memory diagram: transcripts, notes, wiki pages and a small always-loaded memory file, with an offline dreaming loop that verifies, consolidates, promotes and prunes memory between sessions">
+  <defs>
+    <linearGradient id="amBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#08090f"/>
+      <stop offset="50%" style="stop-color:#0a0c12"/>
+      <stop offset="100%" style="stop-color:#0b0907"/>
+    </linearGradient>
+    <radialGradient id="amAmberGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#fbbf24;stop-opacity:0.14"/>
+      <stop offset="100%" style="stop-color:#f59e0b;stop-opacity:0"/>
+    </radialGradient>
+    <radialGradient id="amVioletGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#a78bfa;stop-opacity:0.16"/>
+      <stop offset="100%" style="stop-color:#7c3aed;stop-opacity:0"/>
+    </radialGradient>
+    <linearGradient id="amNode" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#1b1b1b"/>
+      <stop offset="100%" style="stop-color:#131313"/>
+    </linearGradient>
+    <marker id="amArrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="rgba(167,139,250,0.75)"/>
+    </marker>
+    <marker id="amArrowAmber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="rgba(251,191,36,0.65)"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="675" fill="url(#amBg)"/>
+  <ellipse cx="400" cy="380" rx="360" ry="270" fill="url(#amAmberGlow)"/>
+  <ellipse cx="930" cy="360" rx="260" ry="250" fill="url(#amVioletGlow)"/>
+
+  <g opacity="0.045" stroke="#fbbf24" stroke-width="0.5">
+    <line x1="0" y1="112" x2="1200" y2="112"/>
+    <line x1="0" y1="225" x2="1200" y2="225"/>
+    <line x1="0" y1="338" x2="1200" y2="338"/>
+    <line x1="0" y1="450" x2="1200" y2="450"/>
+    <line x1="0" y1="563" x2="1200" y2="563"/>
+    <line x1="300" y1="0" x2="300" y2="675"/>
+    <line x1="600" y1="0" x2="600" y2="675"/>
+    <line x1="900" y1="0" x2="900" y2="675"/>
+  </g>
+
+  <!-- small stars, the "night" -->
+  <g fill="#f5f5f5">
+    <circle cx="820" cy="160" r="1.4" opacity="0.6"/>
+    <circle cx="1080" cy="150" r="1.2" opacity="0.5"/>
+    <circle cx="1130" cy="250" r="1.6" opacity="0.4"/>
+    <circle cx="760" cy="540" r="1.2" opacity="0.45"/>
+    <circle cx="1100" cy="560" r="1.4" opacity="0.5"/>
+    <circle cx="990" cy="130" r="1" opacity="0.6"/>
+  </g>
+
+  <text x="600" y="76" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="15" letter-spacing="5" fill="#fbbf24" opacity="0.85">AI AGENT MEMORY</text>
+  <text x="600" y="112" text-anchor="middle" font-family="Georgia, serif" font-size="30" font-weight="700" fill="#f5f5f5">Write by day. Consolidate by night.</text>
+
+  <!-- Hierarchy: narrow at top, wide at bottom -->
+  <g font-family="Georgia, serif">
+    <rect x="275" y="170" width="250" height="70" rx="12" fill="rgba(251,191,36,0.07)" stroke="#fbbf24" stroke-opacity="0.6"/>
+    <text x="400" y="200" text-anchor="middle" font-size="18" font-weight="700" fill="#fbbf24">Always-loaded file</text>
+    <text x="400" y="223" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="12" fill="#a3a3a3">every session · an index</text>
+
+    <rect x="215" y="258" width="370" height="76" rx="12" fill="url(#amNode)" stroke="#22c55e" stroke-opacity="0.5"/>
+    <text x="400" y="290" text-anchor="middle" font-size="18" font-weight="700" fill="#f5f5f5">Wiki pages</text>
+    <text x="400" y="314" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="12" fill="#22c55e">wiki pages · one per topic</text>
+
+    <rect x="155" y="352" width="490" height="76" rx="12" fill="url(#amNode)" stroke="#06b6d4" stroke-opacity="0.5"/>
+    <text x="400" y="384" text-anchor="middle" font-size="18" font-weight="700" fill="#f5f5f5">Notes</text>
+    <text x="400" y="408" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="12" fill="#06b6d4">tested rules · decisions · traps</text>
+
+    <rect x="95" y="446" width="610" height="84" rx="12" fill="url(#amNode)" stroke="#737373" stroke-opacity="0.6"/>
+    <text x="400" y="480" text-anchor="middle" font-size="18" font-weight="700" fill="#f5f5f5">Transcripts</text>
+    <text x="400" y="504" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="12" fill="#a3a3a3">raw log of everything · the ground truth</text>
+  </g>
+
+  <!-- log lines texture inside transcripts -->
+  <g stroke="#525252" stroke-width="2" stroke-linecap="round" opacity="0.7">
+    <line x1="120" y1="518" x2="200" y2="518"/>
+    <line x1="210" y1="518" x2="250" y2="518"/>
+    <line x1="560" y1="518" x2="640" y2="518"/>
+    <line x1="650" y1="518" x2="685" y2="518"/>
+  </g>
+
+  <!-- Dreaming loop -->
+  <circle cx="930" cy="350" r="150" fill="none" stroke="#a78bfa" stroke-opacity="0.25" stroke-width="1" stroke-dasharray="3 6"/>
+  <g font-family="Georgia, serif">
+    <circle cx="930" cy="350" r="62" fill="url(#amNode)" stroke="#a78bfa" stroke-opacity="0.7"/>
+    <path d="M 948 322 A 30 30 0 1 0 952 374 A 24 24 0 1 1 948 322 Z" fill="#a78bfa" fill-opacity="0.75"/>
+    <text x="930" y="440" text-anchor="middle" font-size="20" font-weight="700" fill="#f5f5f5">Dreaming</text>
+    <text x="930" y="462" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="12" fill="#a3a3a3">offline · between sessions</text>
+  </g>
+
+  <g font-family="ui-monospace, Menlo, monospace" font-size="13">
+    <rect x="870" y="170" width="120" height="32" rx="8" fill="rgba(167,139,250,0.08)" stroke="#a78bfa" stroke-opacity="0.5"/>
+    <text x="930" y="191" text-anchor="middle" fill="#c4b5fd">verify</text>
+
+    <rect x="1030" y="334" width="120" height="32" rx="8" fill="rgba(167,139,250,0.08)" stroke="#a78bfa" stroke-opacity="0.5"/>
+    <text x="1090" y="355" text-anchor="middle" fill="#c4b5fd">consolidate</text>
+
+    <rect x="870" y="498" width="120" height="32" rx="8" fill="rgba(167,139,250,0.08)" stroke="#a78bfa" stroke-opacity="0.5"/>
+    <text x="930" y="519" text-anchor="middle" fill="#c4b5fd">prune</text>
+
+    <rect x="710" y="334" width="120" height="32" rx="8" fill="rgba(167,139,250,0.08)" stroke="#a78bfa" stroke-opacity="0.5"/>
+    <text x="770" y="355" text-anchor="middle" fill="#c4b5fd">promote</text>
+  </g>
+
+  <g stroke="rgba(167,139,250,0.6)" stroke-width="1.6" fill="none" marker-end="url(#amArrow)">
+    <path d="M 995 200 C 1050 230, 1080 280, 1088 326"/>
+    <path d="M 1088 374 C 1080 430, 1040 480, 995 506"/>
+    <path d="M 865 506 C 810 480, 780 430, 772 374"/>
+    <path d="M 772 326 C 780 270, 820 225, 865 200"/>
+  </g>
+
+  <!-- link from hierarchy to dreaming -->
+  <g stroke="rgba(251,191,36,0.55)" stroke-width="1.6" fill="none" marker-end="url(#amArrowAmber)">
+    <path d="M 705 488 C 760 488, 800 470, 860 410"/>
+    <path d="M 706 340 L 536 214" stroke-dasharray="5 4"/>
+  </g>
+  <text x="748" y="512" font-family="ui-monospace, Menlo, monospace" font-size="11" fill="#737373">read log</text>
+  <text x="652" y="262" font-family="ui-monospace, Menlo, monospace" font-size="11" fill="#737373">keep it small</text>
+
+  <text x="600" y="610" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="13" letter-spacing="2" fill="#737373">store what the world cannot tell you · every memory is a prediction · check it against the log</text>
+</svg>
